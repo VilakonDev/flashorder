@@ -1,0 +1,40 @@
+.content {
+    width: 100%;
+    height: 100%;
+    padding:0  50px;
+}
+
+.card {
+    margin: 20px 0;
+    width: 100%;
+    height: 150px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.card .cardItem {
+    width: calc( (100% / 3) - 20px);
+    height: 100%;
+    background-color: white;
+    border-radius: 10px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    padding: 20px;
+}
+
+.cardItem .icon {
+    width: 70px;
+    height: 70px;
+    background-color: #3333;
+    border-radius: 60px;
+    margin-right: 20px;
+}
+
+.cardItem .title {
+    width: auto;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}

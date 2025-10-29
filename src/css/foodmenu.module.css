@@ -1,0 +1,129 @@
+.content {
+    width: 100%;
+    height: 100%;
+    padding:0  50px;
+    overflow-y: auto;
+}
+
+.addMenuBtnBar {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.addMenuBtnBar button {
+    padding: 10px 20px;
+    background-color: #16A461;
+    border: none;
+    border-radius: 10px;
+    color: #fff;
+    font-weight: bold;
+}
+
+.foodList {
+    
+    width: 100%;
+   
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-gap: 10px;
+  
+}
+
+.foodCard {
+    
+    position: relative;
+     height:320px;
+     border-radius: 10px;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+    
+    margin-bottom: 10px;
+}
+
+.foodCard .image {
+    width: 150px;
+    height: 150px;
+    border-radius: 100px;
+    z-index: 1;
+    position: absolute;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+.foodCard .info {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: calc(100% - 80px);
+    background-color: white;
+    border-radius: 10px;
+    padding: 100px 10px 10px 10px;
+   
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    flex-direction: column;
+}
+
+.operator {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+}
+
+.info button {
+    width: 50%;
+    height: 40px;
+    border: none;
+    border-radius: 10px;
+    color: #fff
+;
+font-weight: 500;
+}
+
+.addFoodMenuOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.addFoodMenu {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.addFoodMenu input {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.addBtn {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.addBtn button {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    cursor: pointer;
+}

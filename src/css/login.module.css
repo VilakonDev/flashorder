@@ -1,0 +1,43 @@
+.container {
+  width: 100%;
+  height: 100vh;
+  background-color: #f2f2f2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container .content {
+  width: calc(100% / 2);
+  height: 400px;
+  background-color: white;
+  border-radius: 20px;
+  padding: 20px;
+}
+
+/* Media Query: ถ้าหน้าจอกว้างกว่า 600px */
+@media screen and (max-width: 600px) {
+  .container .content {
+    width: calc(100% - 50px);
+  }
+}
+
+h1 {
+  margin-bottom: 20p;
+}
+
+.inputBox {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.inputBox input {
+  width: 100%;
+  height: 40px;
+}
+
+button{
+  width: 100%;
+  height: 50px;
+  
+}
